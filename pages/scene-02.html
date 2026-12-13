@@ -92,6 +92,10 @@
                 <p class="page-desc">Акт I. Возвращение / Сцена 2 из 9</p>
             </div>
             <div class="btn-group">
+                <a href="history.html" class="btn btn-secondary btn-sm" style="text-decoration: none;">История изменений</a>
+                <button class="btn btn-secondary btn-sm" onclick="window.location.href='full-script.html'">Сценарий
+                    целиком
+                </button>
                 <button class="btn btn-secondary btn-sm" onclick="window.location.href='scene-01.html'">Предыдущая
                 </button>
                 <button class="btn btn-secondary btn-sm" onclick="window.location.href='scene.html'">Следующая</button>
@@ -140,14 +144,22 @@
             <div class="editor-main">
                 <div class="card editor-card" style="padding: 0; overflow: hidden; margin-bottom: 24px;">
                     <div class="editor-toolbar" id="read-toolbar"
-                         style="display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; border-bottom: 1px solid #E8DDC7; background: #FFFCF4;">
-                        <span class="toolbar-zoom" style="color: #827568; font-size: 12px;">100%</span>
+                     style="display: flex; justify-content: space-between; align-items: center; padding: 12px 24px; border-bottom: 1px solid #E8DDC7; background: #FFFCF4;">
+                    <span class="toolbar-zoom" style="color: #827568; font-size: 12px;">100%</span>
+                    <div style="display: flex; gap: 8px;">
+                        <button class="btn btn-secondary btn-sm" id="btn-export-pdf"
+                                style="height: 32px; padding: 0 16px;">Экспорт
+                        </button>
+                        <a href="history.html" class="btn btn-secondary btn-sm"
+                           style="height: 32px; padding: 0 16px; text-decoration: none;">История
+                        </a>
                         <button class="btn btn-secondary btn-sm" id="btn-edit-scene"
                                 style="height: 32px; padding: 0 16px;">Редактировать
                         </button>
                     </div>
+                </div>
 
-                    <div class="editor-toolbar" id="edit-toolbar"
+                <div class="editor-toolbar" id="edit-toolbar"
                          style="display: none; justify-content: space-between; align-items: center; padding: 12px 24px; border-bottom: 1px solid #E8DDC7; background: #F5EFE6;">
                         <div style="display: flex; gap: 8px;">
                             <button class="btn btn-secondary btn-sm" id="btn-bold"
@@ -186,8 +198,9 @@
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <div class="card comments-card">
+            <div class="card comments-card">
                     <div class="comments-header"
                          style="display: flex; align-items: center; justify-content: space-between;">
                         <h3 class="meta-title" style="margin: 0;">Комментарии (1)</h3>
