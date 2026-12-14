@@ -238,8 +238,6 @@
                 </div>
             </div>
 
-            <!-- ДЛЯ ФАЙЛА characters.html (Вставить перед закрывающим тегом </section>) -->
-
             <!-- Доп. персонаж 9 -->
             <div class="character-card char-edit-trigger"
                  style="cursor: pointer; border: 1px solid #E8DDC7; background: #FFFCF4; border-radius: 8px; padding: 16px; padding-left: 24px; position: relative;">
@@ -289,6 +287,19 @@
                         <a href="scene.html" class="badge badge-accent scene-link">05</a>
                     </div>
                 </div>
+            </div>
+
+            <!-- Кнопка добавления внизу списка карточек -->
+            <div class="list-bottom-add" style="grid-column: 1 / -1; display: flex; justify-content: center; margin-top: 24px;">
+                <button
+                        type="button"
+                        class="btn-add-bottom"
+                        onclick="document.getElementById('create-char-btn').click();"
+                        style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border-radius: 10px; border: 1px solid #904D30; background: #FFFCF4; color: #4A3728; font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 500; cursor: pointer;"
+                >
+                    <span style="font-size: 18px; line-height: 1; color: #904D30; font-weight: 600;">+</span>
+                    <span>Добавить</span>
+                </button>
             </div>
         </section>
     </main>
@@ -345,7 +356,8 @@
                 const nameB = b.querySelector('.char-name-truncate').innerText.trim().toLowerCase();
                 return nameA.localeCompare(nameB, 'ru');
             });
-            grid.innerHTML = '';
+
+            // НЕ УДАЛЯЕМ ВСЁ ПОДРЯД, А ПРОСТО ПЕРЕМЕЩАЕМ КАРТОЧКИ
             cards.forEach(card => grid.appendChild(card));
         }
 
@@ -578,7 +590,12 @@
                             </div>
                         </div>
                     `;
-                    grid.appendChild(newCard);
+                    const addBtnBlock = document.querySelector('.list-bottom-add');
+                        if (addBtnBlock) {
+                            grid.insertBefore(newCard, addBtnBlock); // Вставляем новую карточку ПЕРЕД кнопкой
+                        } else {
+                            grid.appendChild(newCard);
+                        }
                 }
 
                 overlay.remove();

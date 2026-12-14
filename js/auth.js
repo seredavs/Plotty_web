@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 btn.style.opacity = '0.8';
                 // Имитируем задержку сети и перекидываем в рабочее пространство
                 setTimeout(() => {
-                    window.location.href = 'organizations.html';
+                    window.location.href = 'profile.html';
                 }, 800);
             });
         }
