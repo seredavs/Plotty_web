@@ -25,3 +25,6 @@
 2. Перейдите в папку с проектом;
 
 3. Откройте файл `index.html` (лендинг) или любую страницу из папки `pages` (например, `board.html`) в вашем браузере.
+
+
+Отчет: https://docs.google.com/document/d/1KnNJhCljbI7znVdOeKUFrGQr4vSK3goo/edit?usp=sharing&ouid=109799371955295780143&rtpof=true&sd=true
